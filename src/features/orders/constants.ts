@@ -71,6 +71,34 @@ export const COLOUR_TYPES = [
   "DOUBLE_RACING_STRIPE",
 ] as const;
 
+export const COLOUR_TYPE_COPY: Record<string, { description: string; title: string }> = {
+  BANDED: {
+    description:
+      "Choose base, front tip, front band, middle band, back band, back tip, and pinline colours.",
+    title: "Banded",
+  },
+  DOUBLE_RACING_STRIPE: {
+    description: "Choose a base, one stripe colour for both stripes, and a pinline colour.",
+    title: "Double racing stripe",
+  },
+  FADED_TIPS: {
+    description: "Choose a base, front tip, back tip, and pinline colour.",
+    title: "Faded tips",
+  },
+  PAINTED_TIPS: {
+    description: "Choose a base, front tip, back tip, and pinline colour.",
+    title: "Painted tips",
+  },
+  PLAIN: {
+    description: "Choose the base colour and pinline. Hull finish stays as a separate override.",
+    title: "Plain",
+  },
+  SINGLE_RACING_STRIPE: {
+    description: "Choose a base, one stripe colour, and a pinline colour.",
+    title: "Single racing stripe",
+  },
+};
+
 export const MODEL_SUGGESTIONS = [
   "Pro Fisha 475",
   "Fusion 480",

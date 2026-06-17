@@ -13,6 +13,23 @@ Standalone full-stack order workspace for Stealth kayak factory orders. The app 
 - Tokenized customer portal at `/portal/[token]`
 - Receiving session workflow with discrepancy logging
 - Customer status email trigger persisted to notification events
+- Public **Design Your Kayak** colour picker at `/design-your-kayak`
+
+## Design Your Kayak (public page)
+
+A customer-facing colour configurator at `/design-your-kayak` (no login
+required). It reuses the Stealth palette and design rules from the internal
+build form: pick a model, material, and design pattern, choose the colours for
+each part, watch a live preview, and submit the design as an enquiry.
+
+Submitted designs are emailed via Resend. Configure these environment
+variables (all optional — the form still completes and shows a confirmation if
+email is not configured):
+
+- `RESEND_API_KEY` — Resend API key used by `src/lib/email.ts`.
+- `EMAIL_FROM` — verified "from" address for outgoing email.
+- `DESIGN_ENQUIRY_TO` — where design enquiries are sent
+  (defaults to `andy@stealthkayaks.co.nz`).
 
 ## Explicitly deferred for the POC
 
